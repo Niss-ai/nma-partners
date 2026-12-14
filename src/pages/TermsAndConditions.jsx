@@ -16,7 +16,7 @@ export default function TermsAndConditions() {
         {/* Header */}
         <div className="mb-12 border-b border-gray-200 pb-10">
           <img
-            src="https://media.db.com/images/public/69b41c6244e8d8d16b53d444/7d746d43e_Screenshot2025-10-24105828.png"
+            src="/logo.png"
             alt="NMA Partners"
             className="h-14 w-auto mb-6"
           />
@@ -66,11 +66,15 @@ export default function TermsAndConditions() {
           <Section title="X. Acceptance">
             <p>By accepting the brokerage services, the business acknowledges that it has read, understood, and agrees to be bound by these terms and conditions.</p>
           </Section>
+
+          <Section title="SMS Program">
+            <p>NMA Partners Account Updates: messages about your funding application and account (status updates, document requests, reminders). Message frequency varies. Message and data rates may apply. Reply HELP for help or contact (929) 415-8933. Reply STOP to cancel; you'll receive one confirmation message and no further texts. Carriers are not liable for delayed or undelivered messages. Consent is not a condition of receiving funding. See our Privacy Policy at <a href="/PrivacyPolicy" className="text-[#A0654A] underline">nma-partners.com/PrivacyPolicy</a>.</p>
+          </Section>
         </div>
 
         {/* Footer */}
         <div className="mt-16 border-t border-gray-200 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-400">
-          <img src="https://media.db.com/images/public/69b41c6244e8d8d16b53d444/7d746d43e_Screenshot2025-10-24105828.png" alt="NMA Partners" className="h-8 w-auto" />
+          <img src="/logo.png" alt="NMA Partners" className="h-8 w-auto" />
           <div className="flex gap-6">
             <Link to="/PrivacyPolicy" className="hover:text-[#A0654A] transition-colors">Privacy Policy</Link>
             <Link to="/TermsAndConditions" className="hover:text-[#A0654A] transition-colors">Terms & Conditions</Link>

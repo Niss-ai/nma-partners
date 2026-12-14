@@ -17,7 +17,7 @@ export default function PrivacyPolicy() {
         {/* Header */}
         <div className="mb-12 border-b border-gray-200 pb-10">
           <img
-            src="https://media.db.com/images/public/69b41c6244e8d8d16b53d444/7d746d43e_Screenshot2025-10-24105828.png"
+            src="/logo.png"
             alt="NMA Partners"
             className="h-14 w-auto mb-6"
           />
@@ -121,6 +121,10 @@ export default function PrivacyPolicy() {
             </SubSection>
           </Section>
 
+          <Section title="SMS Messaging">
+            <p>When you opt in to text messages from NMA Partners, we collect your mobile number to send you messages about your application and account. No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties, excluding aggregators and providers of the text message services. Reply STOP to opt out at any time.</p>
+          </Section>
+
           <Section title="Security of Your Personal Data">
             <p>The security of Your Personal Data is important to Us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While We strive to use commercially acceptable means to protect Your Personal Data, We cannot guarantee its absolute security.</p>
             <p className="mt-2">The Service Providers We use may have access to Your Personal Data. These third-party vendors collect, store, use, process and transfer information about Your activity on Our Service in accordance with their Privacy Policies.</p>
@@ -153,6 +157,8 @@ export default function PrivacyPolicy() {
           <Section title="Contact Us">
             <p>If you have any questions about this Privacy Policy, You can contact us:</p>
             <ul className="list-disc ml-6 mt-2">
+              <li>By phone: <a href="tel:+19294158933" className="text-[#A0654A] underline">(929) 415-8933</a></li>
+              <li>By email: <a href="mailto:kevin@nma-partners.com" className="text-[#A0654A] underline">kevin@nma-partners.com</a></li>
               <li>By visiting this page on our website: <a href="https://www.nma-partners.com" className="text-[#A0654A] underline">www.nma-partners.com</a></li>
             </ul>
           </Section>
@@ -160,7 +166,7 @@ export default function PrivacyPolicy() {
 
         {/* Footer */}
         <div className="mt-16 border-t border-gray-200 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-400">
-          <img src="https://media.db.com/images/public/69b41c6244e8d8d16b53d444/7d746d43e_Screenshot2025-10-24105828.png" alt="NMA Partners" className="h-8 w-auto" />
+          <img src="/logo.png" alt="NMA Partners" className="h-8 w-auto" />
           <div className="flex gap-6">
             <Link to="/PrivacyPolicy" className="hover:text-[#A0654A] transition-colors">Privacy Policy</Link>
             <Link to="/TermsAndConditions" className="hover:text-[#A0654A] transition-colors">Terms & Conditions</Link>

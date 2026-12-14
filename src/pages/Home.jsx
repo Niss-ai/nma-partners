@@ -2,7 +2,6 @@ import React from 'react';
 import Navbar from '../components/Navbar';
 import HeroSection from '../components/HeroSection';
 import RecentFundings from '../components/RecentFundings';
-import TrustBar from '../components/TrustBar';
 import FundingOptions from '../components/FundingOptions';
 import StatsSection from '../components/StatsSection';
 import WhyChooseUs from '../components/WhyChooseUs';
@@ -19,7 +18,6 @@ export default function Home() {
       <Navbar />
       <HeroSection />
       <RecentFundings />
-      <TrustBar />
       <FundingOptions />
       <StatsSection />
       <WhyChooseUs />
