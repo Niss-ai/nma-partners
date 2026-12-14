@@ -8,6 +8,7 @@ import UserNotRegisteredError from '@/components/UserNotRegisteredError';
 import Home from './pages/Home';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsAndConditions from './pages/TermsAndConditions';
+import Apply from './pages/Apply';
 import { Navigate } from 'react-router-dom';
 
 const AuthenticatedApp = () => {
@@ -38,7 +39,9 @@ const AuthenticatedApp = () => {
     <Routes>
       <Route path="/" element={<Navigate to="/Home" replace />} />
       <Route path="/Home" element={<Home />} />
-      <Route path="/PrivacyPolicy" element={<PrivacyPolicy />} />
+      <Route path="/apply" element={<Apply />} />
+<Route path="/Apply" element={<Apply />} />
+<Route path="/PrivacyPolicy" element={<PrivacyPolicy />} />
       <Route path="/TermsAndConditions" element={<TermsAndConditions />} />
       <Route path="*" element={<PageNotFound />} />
     </Routes>
