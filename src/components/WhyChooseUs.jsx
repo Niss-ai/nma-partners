@@ -6,7 +6,7 @@ const features = [
   { icon: Zap, title: 'Fast Funding', desc: 'Get approved in minutes and receive funds as soon as the same day. No waiting weeks for a decision.' },
   { icon: ShieldCheck, title: 'No Hard Credit Pulls', desc: 'Check your eligibility without affecting your credit score. We use soft pulls for initial assessment.' },
   { icon: Users, title: 'Expert Guidance', desc: 'Our experienced advisors help you navigate options and find the best fit for your business needs.' },
-  { icon: FileCheck, title: 'One Application, Multiple Offers', desc: "Apply once and we'll bring you offers from our network of 50+ lenders to find your best match." },
+  { icon: FileCheck, title: 'One Application, One Point of Contact', desc: 'Your NMA advisor works your file directly and presents you with the options you qualify for.' },
 ];
 
 export default function WhyChooseUs() {
@@ -20,7 +20,7 @@ export default function WhyChooseUs() {
               Your funding<br />partner, not just<br />a lender.
             </h2>
             <p className="text-gray-400 mb-12 leading-relaxed">
-              We work to get you the best possible terms from our extensive network of 50+ lenders.
+              Your NMA advisor works your file directly and arranges options with our 50+ lending partners.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-6">

@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Phone } from 'lucide-react';
 
-const APPLY_URL = "https://docuseal.com/d/jkgEWVLA1yDSCN";
+const APPLY_URL = "/apply";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -53,8 +53,7 @@ export default function Navbar() {
             </a>
             <a
               href={APPLY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+                            rel="noopener noreferrer"
               className="bg-[#A0654A] hover:bg-[#8a5240] text-white font-semibold px-6 py-2.5 text-sm transition-colors"
             >
               Apply Now
@@ -79,7 +78,7 @@ export default function Navbar() {
               <a href="tel:+19294158933" className="flex items-center gap-2 text-gray-600">
                 <Phone className="w-4 h-4 text-[#A0654A]" /> (929) 415-8933
               </a>
-              <a href={APPLY_URL} target="_blank" rel="noopener noreferrer" className="block text-center bg-[#A0654A] hover:bg-[#8a5240] text-white font-semibold py-3 transition-colors">
+              <a href={APPLY_URL} rel="noopener noreferrer" className="block text-center bg-[#A0654A] hover:bg-[#8a5240] text-white font-semibold py-3 transition-colors">
                 Apply Now
               </a>
             </div>

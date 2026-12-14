@@ -1,5 +1,5 @@
 import React from 'react';
-import { Package, DollarSign, Building2, Megaphone, TrendingUp, Wrench, UserPlus, Receipt } from 'lucide-react';
+import { Package, DollarSign, Building2, Megaphone, TrendingUp, Wrench, UserPlus } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const useCases = [
@@ -10,7 +10,6 @@ const useCases = [
   { icon: TrendingUp, label: 'Stabilize cash flow' },
   { icon: Wrench, label: 'Upgrade equipment' },
   { icon: UserPlus, label: 'Hire more employees' },
-  { icon: Receipt, label: 'Consolidate business debt' },
 ];
 
 export default function UseCases() {

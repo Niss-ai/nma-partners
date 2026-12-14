@@ -3,7 +3,7 @@ import React from 'react';
 import { ArrowRight, Phone } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const APPLY_URL = "https://docuseal.com/d/jkgEWVLA1yDSCN";
+const APPLY_URL = "/apply";
 
 export default function CTASection() {
   return (
@@ -31,8 +31,7 @@ export default function CTASection() {
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <a
                 href={APPLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+                                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-[#1C1C1C] hover:bg-[#333] text-white font-bold px-8 py-4 transition-colors group"
               >
                 Apply Now

@@ -2,11 +2,11 @@ import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const APPLY_URL = "https://docuseal.com/d/jkgEWVLA1yDSCN";
+const APPLY_URL = "/apply";
 
 const steps = [
   { num: '01', title: 'Complete Your Application', desc: 'Fill out our simple online application in just 5 minutes. Basic business and owner information is all we need to get started.' },
-  { num: '02', title: 'We Bring You Offers', desc: 'Our team reviews your application and connects you with our network of funders, banks, and SBA lenders to find your best options.' },
+  { num: '02', title: 'We Build Your Options', desc: 'Your NMA advisor reviews your application and arranges funding options with our lending partners.' },
   { num: '03', title: 'Get Funded', desc: "Review your offers, choose the best fit, and receive your funds — often as soon as the same day you're approved." },
 ];
 
@@ -25,8 +25,7 @@ export default function HowItWorks() {
             </p>
             <a
               href={APPLY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+                            rel="noopener noreferrer"
               className="mt-8 inline-flex items-center gap-2 bg-[#A0654A] hover:bg-[#8a5240] text-white font-bold px-8 py-4 text-sm transition-colors group"
             >
               Start Your Application

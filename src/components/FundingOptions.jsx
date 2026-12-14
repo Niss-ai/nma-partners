@@ -2,7 +2,7 @@ import React from 'react';
 import { Banknote, CreditCard, Landmark, FileText } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const APPLY_URL = "https://docuseal.com/d/jkgEWVLA1yDSCN";
+const APPLY_URL = "/apply";
 
 const options = [
   {
@@ -47,7 +47,7 @@ export default function FundingOptions() {
             </h2>
           </div>
           <p className="text-gray-500 max-w-xs text-sm leading-relaxed">
-            We connect you with the right solution from our network of trusted lenders, banks, and SBA partners.
+            Your NMA advisor arranges the right solution for your business with our lending partners.
           </p>
         </div>
 
@@ -77,8 +77,7 @@ export default function FundingOptions() {
               </ul>
               <a
                 href={APPLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+                                rel="noopener noreferrer"
                 className="text-xs font-bold text-[#A0654A] uppercase tracking-widest hover:underline"
               >
                 Apply Now →

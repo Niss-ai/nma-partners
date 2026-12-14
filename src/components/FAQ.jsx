@@ -71,7 +71,7 @@ const faqs = [
     items: [
       {
         q: 'What happens after I submit my application?',
-        a: 'One of our funding advisors will review your application and reach out — usually within a few hours during business days. We will go over your options, answer any questions, and present offers that make sense for your situation. There is no pressure.',
+        a: 'One of our funding advisors will review your application and reach out — usually within a few hours during business days. We will go over your options, answer any questions, and present options that make sense for your situation. There is no pressure.',
       },
       {
         q: 'Do I have to accept an offer if I get one?',
@@ -79,7 +79,7 @@ const faqs = [
       },
       {
         q: 'Can I apply if I have existing business debt?',
-        a: 'Yes. Having existing debt does not automatically disqualify you. Some of our programs can even consolidate existing positions. We look at your full picture and find what works.',
+        a: 'Yes. Having existing business debt does not automatically disqualify you. We look at your full picture and find what works.',
       },
       {
         q: 'How is NMA Partners paid?',

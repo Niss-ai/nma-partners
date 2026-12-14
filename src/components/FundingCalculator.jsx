@@ -4,7 +4,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const APPLY_URL = "https://docuseal.com/d/jkgEWVLA1yDSCN";
+const APPLY_URL = "/apply";
 
 export default function FundingCalculator() {
   const [amount, setAmount] = useState(50000);
@@ -83,8 +83,7 @@ export default function FundingCalculator() {
 
             <a
               href={APPLY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+                            rel="noopener noreferrer"
               className="mt-6 w-full flex items-center justify-center gap-2 bg-[#C9A84C] hover:bg-[#b8963e] text-white font-bold py-4 text-sm transition-colors group"
             >
               Get Your Actual Rates

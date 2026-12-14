@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowRight, CheckCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const APPLY_URL = "https://docuseal.com/d/jkgEWVLA1yDSCN";
+const APPLY_URL = "/apply";
 
 const fundingReasons = ['Manage cash flow', 'Buy equipment', 'Grow my business', 'Cover expenses'];
 
@@ -32,14 +32,13 @@ export default function HeroSection() {
             </h1>
 
             <p className="mt-8 text-lg text-gray-500 leading-relaxed max-w-md">
-              Apply once. We bring you offers from multiple funders, banks, and SBA lenders to get you the best possible terms.
+              Apply once. Our team reviews your business and arranges funding through our lending partners — we handle your file start to finish.
             </p>
 
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
               <a
                 href={APPLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+                                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-[#1C1C1C] hover:bg-[#333] text-white font-bold px-8 py-4 text-base transition-colors group"
               >
                 Apply Now
