@@ -69,6 +69,7 @@ export default function TermsAndConditions() {
 
           <Section title="SMS Program">
             <p>NMA Partners Account Updates: messages about your funding application and account (status updates, document requests, reminders). Message frequency varies. Message and data rates may apply. Reply HELP for help or contact (929) 415-8933. Reply STOP to cancel; you'll receive one confirmation message and no further texts. Carriers are not liable for delayed or undelivered messages. Consent is not a condition of receiving funding. See our Privacy Policy at <a href="/PrivacyPolicy" className="text-[#A0654A] underline">nma-partners.com/PrivacyPolicy</a>.</p>
+            <p className="mt-4">NMA Partners Marketing: if you check the separate marketing box on our application form, you agree to receive recurring marketing text messages from NMA Partners about business funding offers, new programs and promotions. This is optional and separate from account updates. Message frequency varies. Message and data rates may apply. Reply HELP for help or contact (929) 415-8933. Reply STOP to cancel; you'll receive one confirmation message and no further texts. Carriers are not liable for delayed or undelivered messages. Consent is not a condition of any purchase or of receiving funding. We do not share your mobile information with third parties or affiliates for marketing or promotional purposes.</p>
           </Section>
         </div>
 

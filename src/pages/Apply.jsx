@@ -10,6 +10,7 @@ const inputClass = "w-full border border-gray-300 bg-white px-4 py-3 text-sm tex
 export default function Apply() {
   const [form, setForm] = useState({ name: '', business: '', phone: '', email: '' });
   const [sms, setSms] = useState(false);
+  const [smsMarketing, setSmsMarketing] = useState(false);
   const [submitting, setSubmitting] = useState(false);
 
   const update = (k) => (e) => setForm({ ...form, [k]: e.target.value });
@@ -31,6 +32,8 @@ export default function Apply() {
           sms_consent: sms ? 'YES - opted in to SMS' : 'NO',
           sms_consent_timestamp: sms ? new Date().toISOString() : '',
           sms_consent_page: window.location.href,
+          sms_marketing_consent: smsMarketing ? 'YES - opted in to marketing SMS' : 'NO',
+          sms_marketing_consent_timestamp: smsMarketing ? new Date().toISOString() : '',
         }),
       });
     } catch (err) {
@@ -67,6 +70,19 @@ export default function Apply() {
             />
             <span>
               I agree to receive SMS messages from NMA Partners about my application and account, including status updates and document requests. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Consent is not a condition of receiving funding. We will not share your mobile information with third parties or affiliates for marketing or promotional purposes.{' '}
+              <a href="/PrivacyPolicy" className="text-[#A0654A] underline">Privacy Policy</a> | <a href="/TermsAndConditions" className="text-[#A0654A] underline">Terms &amp; Conditions</a>
+            </span>
+          </label>
+
+          <label className="flex items-start gap-3 text-xs text-gray-600 leading-relaxed cursor-pointer">
+            <input
+              type="checkbox"
+              checked={smsMarketing}
+              onChange={(e) => setSmsMarketing(e.target.checked)}
+              className="mt-0.5 h-4 w-4 flex-shrink-0 accent-[#A0654A]"
+            />
+            <span>
+              I agree to receive recurring marketing text messages from NMA Partners about business funding offers, new programs and promotions at the mobile number provided. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Consent is not a condition of any purchase or of receiving funding. We will not share your mobile information with third parties or affiliates for marketing or promotional purposes.{' '}
               <a href="/PrivacyPolicy" className="text-[#A0654A] underline">Privacy Policy</a> | <a href="/TermsAndConditions" className="text-[#A0654A] underline">Terms &amp; Conditions</a>
             </span>
           </label>
