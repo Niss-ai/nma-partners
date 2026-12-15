@@ -36,7 +36,7 @@ export default function TermsAndConditions() {
           </Section>
 
           <Section title="III. Fees and Commissions">
-            <p>The business will pay NMA PARTNERS a fee equal to [percentage or flat fee] of the funding amount. NMA PARTNERS may also receive a commission from the financier, which will be disclosed to the business.</p>
+            <p>NMA PARTNERS does not charge the business a fee for its brokerage services. NMA PARTNERS is compensated by the financier through a commission, which will be disclosed to the business.</p>
           </Section>
 
           <Section title="IV. Business Obligations">
@@ -52,7 +52,7 @@ export default function TermsAndConditions() {
           </Section>
 
           <Section title="VII. Governing Law and Jurisdiction">
-            <p>These terms and conditions will be governed by and construed in accordance with the laws of [state/province/country]. Any disputes will be resolved through [dispute resolution process].</p>
+            <p>These terms and conditions will be governed by and construed in accordance with the laws of the State of New York, without regard to its conflict of laws principles. Any disputes arising out of or relating to these terms and conditions will be resolved exclusively in the state or federal courts located in Kings County, New York, and the parties consent to the jurisdiction of those courts.</p>
           </Section>
 
           <Section title="VIII. Entire Agreement">
